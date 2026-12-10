@@ -12,8 +12,6 @@
 
 **Navigation:** [Overview](#overview) · [Status](#implementation-status) · [Architecture](#architecture) · [Data model](#crm-data-model) · [Automation](#automation) · [Testing](#testing-and-validation) · [Results](#results-and-business-value) · [Screenshots](#screenshots) · [Limitations](#limitations-and-future-improvements) · [Docs](#documentation-navigation)
 
----
-
 ## Overview
 
 Brightlane Digital is a fictional agency that sells five services to small and medium-sized businesses: Performance Marketing, SEO, Social Media Management, Branding and Creative, and Website Development. Its team has nine people: a Sales Manager, three Sales Reps, a CRM Admin, an Account Manager, and three Delivery Specialists.
